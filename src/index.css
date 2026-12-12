@@ -348,8 +348,17 @@ main { position: relative; }
 .mini-card > span { font-size: 26px; }
 .mini-card small { display: block; color: var(--muted); font-size: 13.5px; }
 .cert-chips { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 8px; }
-.cert-chips a:hover { background: rgba(71,197,251,.18); border-color: rgba(71,197,251,.5); transform: translateY(-2px); }
-.cert-chips a { text-decoration: none; transition: background .2s, border-color .2s, transform .2s; font-size: 12.5px; padding: 3px 10px; border-radius: 999px; white-space: nowrap; color: #bfe8ff; background: rgba(71,197,251,.08); border: 1px solid rgba(71,197,251,.2); }
+.cert-chips button:hover { background: rgba(71,197,251,.18); border-color: rgba(71,197,251,.5); transform: translateY(-2px); }
+@keyframes certIn { from { opacity: 0; transform: translateY(16px) scale(.97); } to { opacity: 1; transform: none; } }
+.cert-modal { position: fixed; inset: 0; z-index: 1000; display: grid; place-items: center; padding: 20px; background: rgba(3,8,20,.78); backdrop-filter: blur(6px); animation: certFade .2s ease; }
+@keyframes certFade { from { opacity: 0; } }
+.cert-modal-box { width: min(900px, 100%); max-height: 100%; overflow: auto; border-radius: 18px; background: #0b1628; border: 1px solid rgba(71,197,251,.25); box-shadow: 0 30px 80px rgba(0,0,0,.6); animation: certIn .25s cubic-bezier(.2,.8,.2,1); }
+.cert-modal-head { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 12px 14px 12px 20px; }
+.cert-modal-head b { font-size: 15px; }
+.cert-modal-close { flex: none; width: 36px; height: 36px; border-radius: 50%; border: 1px solid rgba(255,255,255,.2); background: rgba(255,255,255,.06); color: #fff; font-size: 15px; cursor: pointer; transition: background .2s, transform .2s; }
+.cert-modal-close:hover { background: rgba(255,80,80,.25); transform: rotate(90deg); }
+.cert-modal img { display: block; width: 100%; height: auto; }
+.cert-chips button { cursor: pointer; font-family: inherit; transition: background .2s, border-color .2s, transform .2s; font-size: 12.5px; padding: 3px 10px; border-radius: 999px; white-space: nowrap; color: #bfe8ff; background: rgba(71,197,251,.08); border: 1px solid rgba(71,197,251,.2); }
 
 /* ================= SKILLS ================= */
 .skills-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }

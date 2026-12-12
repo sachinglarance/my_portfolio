@@ -33,17 +33,17 @@ export const skills = [
 export const certifications = {
   issuer: 'Anthropic Academy',
   year: 2026,
-  // Each name opens its certificate PDF from public/certificates/
+  // Each name opens its certificate image (public/certificates/) in a popup
   courses: [
-    { name: 'Claude Code in Action', file: '/certificates/claude-code-in-action.pdf' },
-    { name: 'Claude Code 101', file: '/certificates/claude-code-101.pdf' },
-    { name: 'Introduction to Model Context Protocol', file: '/certificates/introduction-to-model-context-protocol.pdf' },
-    { name: 'Introduction to Subagents', file: '/certificates/introduction-to-subagents.pdf' },
-    { name: 'Introduction to Agent Skills', file: '/certificates/introduction-to-agent-skills.pdf' },
-    { name: 'Claude Platform 101', file: '/certificates/claude-platform-101.pdf' },
-    { name: 'AI Fluency: Framework and Foundations', file: '/certificates/ai-fluency-framework-foundations.pdf' },
-    { name: 'Claude 101', file: '/certificates/claude-101.pdf' },
-    { name: 'Introduction to Claude Cowork', file: '/certificates/introduction-to-claude-cowork.pdf' },
+    { name: 'Claude Code in Action', image: '/certificates/claude-code-in-action.jpg' },
+    { name: 'Claude Code 101', image: '/certificates/claude-code-101.jpg' },
+    { name: 'Introduction to Model Context Protocol', image: '/certificates/introduction-to-model-context-protocol.jpg' },
+    { name: 'Introduction to Subagents', image: '/certificates/introduction-to-subagents.jpg' },
+    { name: 'Introduction to Agent Skills', image: '/certificates/introduction-to-agent-skills.jpg' },
+    { name: 'Claude Platform 101', image: '/certificates/claude-platform-101.jpg' },
+    { name: 'AI Fluency: Framework and Foundations', image: '/certificates/ai-fluency-framework-foundations.jpg' },
+    { name: 'Claude 101', image: '/certificates/claude-101.jpg' },
+    { name: 'Introduction to Claude Cowork', image: '/certificates/introduction-to-claude-cowork.jpg' },
   ],
 }
 

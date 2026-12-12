@@ -2,6 +2,7 @@ import { useEffect, useState } from 'react'
 import { codeTokens, certifications } from '../data'
 import { useInView, useTilt } from '../hooks'
 import ProfilePhoto from './ProfilePhoto'
+import CertModal from './CertModal'
 
 const totalChars = codeTokens.reduce((n, [t]) => n + t.length, 0)
 
@@ -31,6 +32,7 @@ function TypedCode() {
 
 export default function About() {
   const tilt = useTilt(10)
+  const [cert, setCert] = useState(null)
   return (
     <section className="section" id="about">
       <div className="section-head reveal">
@@ -63,7 +65,7 @@ export default function About() {
           <div className="about-cards">
             <div className="mini-card"><span>🎓</span><div><b>B.E. (ECE)</b><small>Sri Shanmugha College of Engineering and Technology · 2023 · CGPA 8.49</small></div></div>
             <div className="mini-card"><span>🏆</span><div><b>Leadership</b><small>Sports &amp; cultural team President · Won the overall inter-college championship</small></div></div>
-            <div className="mini-card"><span>📜</span><div><b>Certifications · {certifications.issuer} ({certifications.year})</b><div className="cert-chips">{certifications.courses.map((c) => <a key={c.name} href={c.file} target="_blank" rel="noopener noreferrer" title={`View ${c.name} certificate`}>{c.name} ↗</a>)}</div></div></div>
+            <div className="mini-card"><span>📜</span><div><b>Certifications · {certifications.issuer} ({certifications.year})</b><div className="cert-chips">{certifications.courses.map((c) => <button type="button" key={c.name} onClick={() => setCert(c)} title={`View ${c.name} certificate`}>{c.name}</button>)}</div></div></div>
             <div className="mini-card"><span>🗣️</span><div><b>Languages</b><small>English · Tamil</small></div></div>
           </div>
         </div>
@@ -75,6 +77,7 @@ export default function About() {
         </div>
         <TypedCode />
       </div>
+      <CertModal cert={cert} onClose={() => setCert(null)} />
     </section>
   )
 }
