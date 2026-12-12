@@ -8,6 +8,8 @@ export const profile = {
   phoneRaw: '+916379080998',
   linkedin: 'https://www.linkedin.com/in/sachinglarance',
   github: 'https://github.com/sachinglarance/',
+  resume: '/SachinCharles_Resume.pdf',
+  resumeAts: '/SachinCharles_A_Resume.pdf',
 }
 
 export const stats = [

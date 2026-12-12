@@ -7,6 +7,8 @@ export default function Contact() {
     { icon: '📞', label: 'Phone', value: profile.phone, href: `tel:${profile.phoneRaw}` },
     { icon: '💼', label: 'LinkedIn', value: '/in/sachinglarance', href: profile.linkedin, ext: true },
     { icon: '🐙', label: 'GitHub', value: '@sachinglarance', href: profile.github, ext: true },
+    { icon: '📄', label: 'Resume', value: 'Download PDF', href: profile.resume, file: 'SachinCharles_Resume.pdf' },
+    { icon: '🧾', label: 'Resume · ATS version', value: 'Download PDF', href: profile.resumeAts, file: 'SachinCharles_A_Resume.pdf' },
   ]
   return (
     <section className="section" id="contact">
@@ -17,7 +19,7 @@ export default function Contact() {
           <p className="muted">You can reach me through any of these.</p>
           <div className="contact-links">
             {links.map((l) => (
-              <a key={l.label} href={l.href} className="c-link" {...(l.ext ? { target: '_blank', rel: 'noopener noreferrer' } : {})}>
+              <a key={l.label} href={l.href} className="c-link" {...(l.ext ? { target: '_blank', rel: 'noopener noreferrer' } : {})} {...(l.file ? { download: l.file } : {})}>
                 <span>{l.icon}</span><div><small>{l.label}</small><b>{l.value}</b></div>
               </a>
             ))}
