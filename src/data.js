@@ -21,13 +21,13 @@ export const stats = [
 export const skills = [
   { icon: '📱', title: 'Languages', tags: ['Dart', 'Kotlin', 'Swift', 'SQL'] },
   { icon: '🎨', title: 'Frameworks & UI', tags: ['Flutter', 'Material 3', 'Cupertino Widgets', 'Responsive UI', 'Animations'] },
-  { icon: '⚙️', title: 'Native Integration', tags: ['Platform Channels', 'Android SDK (Kotlin)', 'iOS Setup in Xcode', 'Permissions', 'Background Tasks', 'Deep Linking'] },
+  { icon: '⚙️', title: 'Native Integration', tags: ['Platform Channels', 'Android SDK (Kotlin)', 'iOS Setup (Xcode)', 'Permissions', 'Background Tasks', 'Deep Linking'] },
   { icon: '🧠', title: 'Architecture & State', tags: ['Clean Architecture', 'MVVM', 'Riverpod', 'Provider', 'SOLID', 'Dependency Injection'] },
-  { icon: '🔥', title: 'Backend, Data & Offline', tags: ['REST APIs', 'Dio', 'WebSocket', 'MQTT', 'Firebase Auth', 'Firestore', 'FCM', 'SQLite', 'Offline Sync'] },
-  { icon: '🧪', title: 'Quality & Performance', tags: ['Unit / Widget Tests', 'Integration Tests', 'Sentry', 'Flutter DevTools', 'Secure Storage'] },
+  { icon: '🔥', title: 'Backend, Data & Offline', tags: ['REST APIs (Dio)', 'WebSocket', 'MQTT', 'Firebase Auth', 'Firestore', 'FCM', 'SQLite', 'Offline Sync'] },
+  { icon: '🧪', title: 'Quality & Performance', tags: ['Unit / Widget Tests', 'Integration Tests', 'Sentry (Crash Monitoring)', 'Flutter DevTools', 'Secure Storage'] },
   { icon: '🚀', title: 'CI/CD & Release', tags: ['Fastlane', 'Jenkins', 'Play Console', 'App Store Connect', 'TestFlight'] },
   { icon: '🛠️', title: 'Tools & Workflow', tags: ['Git', 'Android Studio', 'Xcode', 'Jira', 'Postman', 'Bruno', 'Cursor', 'Claude'] },
-  { icon: '🤖', title: 'AI-Assisted Development', tags: ['ChatGPT', 'Claude', 'Cursor'], wide: true,
+  { icon: '🤖', title: 'AI-Assisted Development', tags: ['Claude', 'Cursor'], wide: true,
     note: 'I use AI tools every day to speed up development, debugging, code reviews and documentation.' },
 ]
 
@@ -50,7 +50,7 @@ export const experience = [
     ],
   },
   {
-    role: 'Flutter & UI/UX Developer Intern',
+    role: 'Flutter & UI/UX Developer Intern (Part-time)',
     company: 'FintechGie',
     period: '2020 — 2022',
     points: [
@@ -66,7 +66,7 @@ export const projects = [
     name: 'BT Homecare',
     playStore: 'https://play.google.com/store/apps/details?id=com.e2infosystems.bt_caregiver',
     appStore: 'https://apps.apple.com/in/app/bt-caregiver/id6482351707',
-    subtitle: 'Caregiver & Family Care App',
+    subtitle: 'Caregiver & Family App',
     points: [
       'Connects <b>caregivers and families</b> with secure, <b>role-based access</b> to care information.',
       'Caregivers view assigned communities and resident info, and coordinate care tasks with a <b>native QR scanner</b> (Kotlin, via Platform Channels) for hands-free workflows.',
@@ -74,7 +74,7 @@ export const projects = [
       'Care dashboard, effortless check-in, <b>vitals tracking</b> and organised care checklists.',
       'Secure login for caregivers and <b>family members</b>, with <b>Forgot Password</b> account recovery.',
     ],
-    tags: ['Flutter', 'Platform Channels', 'Role-based Auth', 'QR Scanner', 'Real-time'],
+    tags: ['Flutter', 'Platform Channels (Kotlin)', 'Role-based Auth', 'QR Scanner', 'Real-time'],
   },
   {
     id: 'car',
@@ -98,7 +98,7 @@ export const projects = [
     name: 'BT DO',
     playStore: 'https://play.google.com/store/apps/details?id=com.e2infosystems.do_app',
     appStore: 'https://apps.apple.com/in/app/bt-do/id1488297807',
-    subtitle: 'Offline Form App for an NGO',
+    subtitle: 'Offline Form App for NGO',
     points: [
       'An <b>offline-first form application</b> for NGO field teams who work on water pumps.',
       'Teams fill in and submit <b>installation</b>, <b>community assessment</b> and <b>maintenance</b> report forms on the go.',
