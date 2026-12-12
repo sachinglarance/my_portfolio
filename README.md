@@ -2,7 +2,7 @@
 
 Personal portfolio: Flutter Developer. Built with React + Vite.
 
-**Live:** hosted on Vercel
+**Live:** https://sachinglarance.vercel.app
 
 ## Run locally
 
