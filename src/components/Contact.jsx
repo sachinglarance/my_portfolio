@@ -7,8 +7,7 @@ export default function Contact() {
     { icon: '📞', label: 'Phone', value: profile.phone, href: `tel:${profile.phoneRaw}` },
     { icon: '💼', label: 'LinkedIn', value: '/in/sachinglarance', href: profile.linkedin, ext: true },
     { icon: '🐙', label: 'GitHub', value: '@sachinglarance', href: profile.github, ext: true },
-    { icon: '📄', label: 'Resume', value: 'Download PDF', href: profile.resumeAts, file: 'SachinCharles_A_Resume.pdf' },
-    { icon: '🎨', label: 'Resume · Designed version', value: 'Download PDF', href: profile.resume, file: 'SachinCharles_Resume.pdf' },
+    { icon: '📄', label: 'Resume', value: 'Download PDF', href: profile.resume, file: 'SachinCharles_A_Resume.pdf' },
   ]
   return (
     <section className="section" id="contact">

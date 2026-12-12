@@ -44,7 +44,7 @@ export default function Hero() {
             <span>View My Work</span>
             <svg viewBox="0 0 24 24" width="18" height="18"><path fill="currentColor" d="M12 4l-1.4 1.4 5.6 5.6H4v2h12.2l-5.6 5.6L12 20l8-8z" /></svg>
           </a>
-          <a href={profile.resumeAts} download="SachinCharles_A_Resume.pdf" className="btn btn-ghost">
+          <a href={profile.resume} download="SachinCharles_A_Resume.pdf" className="btn btn-ghost">
             <svg viewBox="0 0 24 24" width="18" height="18"><path fill="currentColor" d="M5 20h14v-2H5v2zm7-18l-1.4 1.4L13 5.8V15h-2V5.8L8.4 3.4 7 4.8 12 9.8l5-5-1.4-1.4L13 5.8z" /></svg>
             <span>Download Resume</span>
           </a>
