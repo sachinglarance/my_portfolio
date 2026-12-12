@@ -15,7 +15,7 @@ npm run dev
 
 All resume content (skills, experience, projects) lives in `src/data.js`.
 Profile photo: `public/profile.jpg`.
-Resume PDFs (download buttons): `public/SachinCharles_Resume.pdf` (designed) and `public/SachinCharles_A_Resume.pdf` (ATS). Their HTML sources are in `resumes/`.
+Resume PDFs: `resumes/` holds both PDFs plus the HTML sources. The site serves the copies in `public/`: `SachinCharles_A_Resume.pdf` (ATS, used by the Download Resume button) and `SachinCharles_Resume.pdf` (designed). After changing a PDF, copy it to both folders.
 
 ## Deploy
 
