@@ -28,8 +28,14 @@ export const skills = [
   { icon: '🚀', title: 'CI/CD & Release', tags: ['Fastlane', 'Jenkins', 'Play Console', 'App Store Connect', 'TestFlight'] },
   { icon: '🛠️', title: 'Tools & Workflow', tags: ['Git', 'Android Studio', 'Xcode', 'Jira', 'Postman', 'Bruno', 'Cursor', 'Claude'] },
   { icon: '🤖', title: 'AI-Assisted Development', tags: ['Claude', 'Cursor'], wide: true,
-    note: 'I use AI tools every day to speed up development, debugging, code reviews and documentation.' },
+    note: 'I use AI tools every day to speed up development, debugging, code reviews and documentation, and I\'ve completed 9 Anthropic Academy courses on Claude Code, MCP, subagents and agent skills.' },
 ]
+
+export const certifications = {
+  issuer: 'Anthropic Academy',
+  year: 2026,
+  courses: ['Claude Code in Action', 'Claude Code 101', 'Introduction to Model Context Protocol', 'Introduction to Subagents', 'Introduction to Agent Skills', 'Claude Platform 101', 'AI Fluency: Framework and Foundations', 'Claude 101', 'Introduction to Claude Cowork'],
+}
 
 export const softSkills = ['🤝 Teamwork', '⏱️ Time Management', '🧩 Problem Solving', '💡 Critical Thinking']
 

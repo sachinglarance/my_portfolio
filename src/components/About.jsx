@@ -1,5 +1,5 @@
 import { useEffect, useState } from 'react'
-import { codeTokens } from '../data'
+import { codeTokens, certifications } from '../data'
 import { useInView, useTilt } from '../hooks'
 import ProfilePhoto from './ProfilePhoto'
 
@@ -63,6 +63,7 @@ export default function About() {
           <div className="about-cards">
             <div className="mini-card"><span>🎓</span><div><b>B.E. (ECE)</b><small>Sri Shanmugha College of Engineering and Technology · 2023 · CGPA 8.49</small></div></div>
             <div className="mini-card"><span>🏆</span><div><b>Leadership</b><small>Sports &amp; cultural team President · Won the overall inter-college championship</small></div></div>
+            <div className="mini-card"><span>📜</span><div><b>Certifications · {certifications.issuer} ({certifications.year})</b><small>{certifications.courses.join(' · ')}</small></div></div>
             <div className="mini-card"><span>🗣️</span><div><b>Languages</b><small>English · Tamil</small></div></div>
           </div>
         </div>
