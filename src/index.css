@@ -702,3 +702,5 @@ main.ready .name-wipe::after { animation: wipeBar 1.4s ease .75s forwards; }
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; }
 }
+.cert-chips button.featured { color: #ffd9c7; font-weight: 600; background: rgba(217,119,87,.16); border-color: rgba(217,119,87,.55); box-shadow: 0 0 12px rgba(217,119,87,.25); }
+.cert-chips button.featured:hover { background: rgba(217,119,87,.28); border-color: rgba(217,119,87,.8); }

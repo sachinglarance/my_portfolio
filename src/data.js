@@ -35,8 +35,8 @@ export const certifications = {
   year: 2026,
   // Each name opens its certificate image (public/certificates/) in a popup
   courses: [
-    { name: 'Claude Code in Action', image: '/certificates/claude-code-in-action.jpg' },
-    { name: 'Claude Code 101', image: '/certificates/claude-code-101.jpg' },
+    { name: 'Claude Code in Action', image: '/certificates/claude-code-in-action.jpg', featured: true },
+    { name: 'Claude Code 101', image: '/certificates/claude-code-101.jpg', featured: true },
     { name: 'Introduction to Model Context Protocol', image: '/certificates/introduction-to-model-context-protocol.jpg' },
     { name: 'Introduction to Subagents', image: '/certificates/introduction-to-subagents.jpg' },
     { name: 'Introduction to Agent Skills', image: '/certificates/introduction-to-agent-skills.jpg' },
