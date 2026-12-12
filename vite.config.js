@@ -1,8 +1,8 @@
 import { defineConfig } from 'vite'
 import react from '@vitejs/plugin-react'
 
-// base: './' keeps asset paths relative so it works on any GitHub Pages repo URL
+// Hosted on Vercel at the domain root
 export default defineConfig({
   plugins: [react()],
-  base: './',
+  base: '/',
 })
