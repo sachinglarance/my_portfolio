@@ -24,7 +24,7 @@ export const skills = [
   { icon: '🔥', title: 'Backend, Data & Offline', tags: ['REST APIs', 'Dio', 'WebSocket', 'MQTT', 'Firebase Auth', 'Firestore', 'FCM', 'SQLite', 'Offline Sync'] },
   { icon: '🧪', title: 'Quality & Performance', tags: ['Unit / Widget Tests', 'Integration Tests', 'Sentry', 'Flutter DevTools', 'Secure Storage'] },
   { icon: '🚀', title: 'CI/CD & Release', tags: ['Fastlane', 'Jenkins', 'Play Console', 'App Store Connect', 'TestFlight'] },
-  { icon: '🛠️', title: 'Tools & Workflow', tags: ['Git', 'Android Studio', 'Xcode', 'Jira', 'Postman', 'Bruno'] },
+  { icon: '🛠️', title: 'Tools & Workflow', tags: ['Git', 'Android Studio', 'Xcode', 'Jira', 'Postman', 'Bruno', 'Cursor', 'Claude'] },
   { icon: '🤖', title: 'AI-Assisted Development', tags: ['ChatGPT', 'Claude', 'Cursor'], wide: true,
     note: 'I use AI tools every day to speed up development, debugging, code reviews and documentation.' },
 ]
@@ -42,17 +42,9 @@ export const experience = [
       'Built and shipped <b>scalable cross-platform apps for Android & iOS</b>, owning features end-to-end from design to release.',
       'Wrote <b>native Android modules in Kotlin</b> via Platform Channels for camera/QR, permissions and background sync, and handled <b>iOS project setup in Xcode</b>.',
       'Integrated <b>REST APIs</b>, <b>Firebase</b> (Auth, Firestore, FCM) and <b>MQTT</b> for real-time data sync and push notifications.',
-      'Optimized UI rendering and data flows using <b>Flutter DevTools</b> profiling, reducing API response time by <b>~25%</b>.',
-      '<b>Reduced crash rates by ~90%</b> using Sentry monitoring; added unit & widget tests to catch regressions early.',
+      'Optimized UI rendering and data flows using <b>Flutter DevTools</b> profiling.',
+      'Debugged and fixed hidden app errors not visible to users, tracked with <b>Sentry</b>, <b>reducing errors by ~90%</b>; added unit & widget tests to catch regressions early.',
       'Automated builds with <b>CI/CD (Fastlane, Jenkins)</b>; managed releases via Play Console, App Store Connect & TestFlight.',
-    ],
-  },
-  {
-    role: 'Trainee',
-    company: 'E2 Infosystems Pvt Ltd · Chennai',
-    period: 'MAR 2023 — MAY 2023',
-    points: [
-      'Trained on <b>Flutter, Dart</b> and the team\'s mobile development workflow before moving into a full-time developer role.',
     ],
   },
   {
@@ -61,7 +53,6 @@ export const experience = [
     period: '2020 — 2022',
     points: [
       '<b>UI/UX design</b> and <b>Flutter development</b> for health & ed-tech mobile apps.',
-      'Gained hands-on experience building and maintaining mobile applications.',
     ],
   },
 ]
@@ -70,7 +61,9 @@ export const projects = [
   {
     id: 'care',
     tag: 'Health-tech · Live on App Store & Play Store',
-    name: 'Home Care Companion',
+    name: 'BT Homecare',
+    playStore: 'https://play.google.com/store/apps/details?id=com.e2infosystems.bt_caregiver',
+    appStore: 'https://apps.apple.com/in/app/bt-caregiver/id6482351707',
     subtitle: 'Caregiver & Family Care App',
     points: [
       'Connects <b>caregivers and families</b> with secure, <b>role-based access</b> to care information.',
@@ -84,8 +77,10 @@ export const projects = [
   {
     id: 'car',
     tag: 'Automotive · Multi-tenant · Live on App Store & Play Store',
-    name: 'Roadside Assist',
-    subtitle: 'One-Call Car Repair & Roadside Help',
+    name: 'ConViniCar',
+    playStore: 'https://play.google.com/store/apps/details?id=com.e2infosystems.convini_car',
+    appStore: 'https://apps.apple.com/in/app/convinicar/id1588041972',
+    subtitle: 'Car Repair & Roadside Help',
     points: [
       'Helps car owners after an <b>unexpected breakdown or accident</b>: <b>one request</b> dispatches towing, repair, car rental and insurance as a single service.',
       'Developed a <b>multi-tenant</b> mobile application for managing vehicle service bookings.',
@@ -98,7 +93,9 @@ export const projects = [
   {
     id: 'form',
     tag: 'NGO · Offline Forms · Live on App Store & Play Store',
-    name: 'Field Forms',
+    name: 'BT DO',
+    playStore: 'https://play.google.com/store/apps/details?id=com.e2infosystems.do_app',
+    appStore: 'https://apps.apple.com/in/app/bt-do/id1488297807',
     subtitle: 'Offline Form App for an NGO',
     points: [
       'An <b>offline-first form application</b> for NGO field teams who work on water pumps.',

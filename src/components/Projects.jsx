@@ -118,6 +118,10 @@ export default function Projects() {
                 {p.points.map((pt, j) => <li key={j} style={{ '--j': j }} dangerouslySetInnerHTML={{ __html: pt }} />)}
               </ul>
               <div className="tags">{p.tags.map((t) => <span key={t}>{t}</span>)}</div>
+              <div className="store-links">
+                <a href={p.playStore} target="_blank" rel="noopener noreferrer">▶ Play Store</a>
+                <a href={p.appStore} target="_blank" rel="noopener noreferrer"> App Store</a>
+              </div>
             </div>
           </div>
         )
