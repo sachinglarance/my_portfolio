@@ -33,7 +33,18 @@ export const skills = [
 export const certifications = {
   issuer: 'Anthropic Academy',
   year: 2026,
-  courses: ['Claude Code in Action', 'Claude Code 101', 'Introduction to Model Context Protocol', 'Introduction to Subagents', 'Introduction to Agent Skills', 'Claude Platform 101', 'AI Fluency: Framework and Foundations', 'Claude 101', 'Introduction to Claude Cowork'],
+  // Each name opens its certificate PDF from public/certificates/
+  courses: [
+    { name: 'Claude Code in Action', file: '/certificates/claude-code-in-action.pdf' },
+    { name: 'Claude Code 101', file: '/certificates/claude-code-101.pdf' },
+    { name: 'Introduction to Model Context Protocol', file: '/certificates/introduction-to-model-context-protocol.pdf' },
+    { name: 'Introduction to Subagents', file: '/certificates/introduction-to-subagents.pdf' },
+    { name: 'Introduction to Agent Skills', file: '/certificates/introduction-to-agent-skills.pdf' },
+    { name: 'Claude Platform 101', file: '/certificates/claude-platform-101.pdf' },
+    { name: 'AI Fluency: Framework and Foundations', file: '/certificates/ai-fluency-framework-foundations.pdf' },
+    { name: 'Claude 101', file: '/certificates/claude-101.pdf' },
+    { name: 'Introduction to Claude Cowork', file: '/certificates/introduction-to-claude-cowork.pdf' },
+  ],
 }
 
 export const softSkills = ['🤝 Teamwork', '⏱️ Time Management', '🧩 Problem Solving', '💡 Critical Thinking']

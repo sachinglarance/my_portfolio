@@ -348,7 +348,8 @@ main { position: relative; }
 .mini-card > span { font-size: 26px; }
 .mini-card small { display: block; color: var(--muted); font-size: 13.5px; }
 .cert-chips { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 8px; }
-.cert-chips span { font-size: 12.5px; padding: 3px 10px; border-radius: 999px; white-space: nowrap; color: #bfe8ff; background: rgba(71,197,251,.08); border: 1px solid rgba(71,197,251,.2); }
+.cert-chips a:hover { background: rgba(71,197,251,.18); border-color: rgba(71,197,251,.5); transform: translateY(-2px); }
+.cert-chips a { text-decoration: none; transition: background .2s, border-color .2s, transform .2s; font-size: 12.5px; padding: 3px 10px; border-radius: 999px; white-space: nowrap; color: #bfe8ff; background: rgba(71,197,251,.08); border: 1px solid rgba(71,197,251,.2); }
 
 /* ================= SKILLS ================= */
 .skills-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
