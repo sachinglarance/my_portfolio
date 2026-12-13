@@ -85,7 +85,7 @@ export const projects = [
     subtitle: 'Caregiver & Family App',
     points: [
       'Connects <b>caregivers and families</b> with secure, <b>role-based access</b> to care information.',
-      'Caregivers view assigned communities and resident info, and coordinate care tasks with a <b>native QR scanner</b> (Kotlin, via Platform Channels) for hands-free workflows.',
+      'Caregivers view assigned communities and resident info, and coordinate care tasks with a <b>QR scanner</b> for hands-free workflows.',
       'Family members select their loved one and get <b>real-time updates</b> from anywhere.',
       'Care dashboard, effortless check-in, <b>vitals tracking</b> and organised care checklists.',
       'Secure login for caregivers and <b>family members</b>, with <b>Forgot Password</b> account recovery.',
