@@ -68,7 +68,7 @@ export const experience = [
   {
     role: 'Flutter & UI/UX Developer Intern (Part-time)',
     company: 'FintechGie',
-    period: '2020 — 2022',
+    period: 'Jul 2020 — Jul 2022',
     points: [
       '<b>UI/UX design</b> and <b>Flutter development</b> for health & ed-tech mobile apps.',
     ],
